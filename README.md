@@ -21,6 +21,8 @@ This project examines relationships between compulsory voting, socioeconomic dev
 
 ## Data Sources
 
+Raw data files are not included; download them from the sources below or from links in the full research report
+
 - Constituency-Level Elections Archive (CLEA)
 - International IDEA
 - World Bank
