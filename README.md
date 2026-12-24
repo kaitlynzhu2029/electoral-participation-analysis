@@ -24,7 +24,3 @@ This project examines relationships between compulsory voting, socioeconomic dev
 - International IDEA
 - World Bank
 - United Nations Development Programme (UNDP)
-
-## Author
-
-Kaitlyn Zhu | Northwestern University
