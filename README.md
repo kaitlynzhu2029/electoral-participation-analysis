@@ -9,7 +9,7 @@ This project examines relationships between compulsory voting, socioeconomic dev
 ## Project Materials
 
 - [Full Research Report (100/100 pts)](https://kaitlynzhu2029.github.io/electoral-participation-analysis/Final_Report.html)
-- [Original Jupyter Notebook (.ipynb)](Project_Code_Template.ipynb)
+- [Original Jupyter Notebook (.ipynb)](Final_Code.ipynb)
 - [Python Code as HTML](https://kaitlynzhu2029.github.io/electoral-participation-analysis/Final_Code.html)
 
 ## Method
