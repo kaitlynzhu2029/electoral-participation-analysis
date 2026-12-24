@@ -9,7 +9,9 @@ This project examines relationships between compulsory voting, socioeconomic dev
 ## Project Materials
 
 - Full Research Report (score: 100/100): https://kaitlynzhu2029.github.io/electoral-participation-analysis/Final_Report.html
-- Python Code and Analysis: https://kaitlynzhu2029.github.io/electoral-participation-analysis/Final_Code.html
+- Python Code Notebook: Project_Code_Template.ipynb
+- Python Code HTML: https://kaitlynzhu2029.github.io/electoral-participation-analysis/Final_Code.html
+
 ## Method
 
 - Python, pandas, NumPy, Matplotlib, and seaborn
