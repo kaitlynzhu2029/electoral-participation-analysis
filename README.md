@@ -1,5 +1,4 @@
-# A Cross-National Comparison of Compulsory Voting,
-Development, and Electoral Participation
+# A Cross-National Comparison of Compulsory Voting, Development, and Electoral Participation
 
 Independent research project for STAT 303-1: Data Science with Python, Northwestern University, Fall 2026.
 
