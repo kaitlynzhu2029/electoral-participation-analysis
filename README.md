@@ -8,9 +8,9 @@ Independent research project for STAT 303-1: Data Science with Python, Northwest
 This project examines relationships between compulsory voting, socioeconomic development, electoral competitiveness, and voter turnout across Singapore, the United States, Thailand, Malaysia, Honduras, and the Philippines from 2011 to 2020.
 ## Project Materials
 
-- Full Research Report (score: 100/100): https://kaitlynzhu2029.github.io/electoral-participation-analysis/Final_Report.html
-- Python Code Notebook: Project_Code_Template.ipynb
-- Python Code HTML: https://kaitlynzhu2029.github.io/electoral-participation-analysis/Final_Code.html
+- [Full Research Report, 100/100 pts](https://kaitlynzhu2029.github.io/electoral-participation-analysis/Final_Report.html)
+- [Original Jupyter Notebook (.ipynb)](Project_Code_Template.ipynb)-
+- [Python Code HTML](https://kaitlynzhu2029.github.io/electoral-participation-analysis/Final_Code.html)
 
 ## Method
 
