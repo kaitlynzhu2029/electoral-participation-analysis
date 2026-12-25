@@ -14,7 +14,6 @@ This project examines relationships between compulsory voting, socioeconomic dev
 ## Method
 
 - Python, pandas, NumPy, Matplotlib, and seaborn
-- Processing 1.37 million electoral records
 - Data cleaning and multi-source dataset integration
 - Exploratory data analysis and correlation analysis
 - National and constituency-level comparisons
